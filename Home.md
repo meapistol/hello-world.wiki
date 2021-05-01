@@ -2,11 +2,11 @@ Welcome to the hello-world wiki!
 
 How does it look?
 
-# This is just for testing
+# Major heading
 
 And this is a sentence
 
-## Another heading
+## Subheading
 text
 
-###  error?
+###  Third level heading
