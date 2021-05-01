@@ -7,4 +7,6 @@ How does it look?
 And this is a sentence
 
 ## Another heading
-text###  error?
+text
+
+###  error?
