@@ -7,6 +7,13 @@ How does it look?
 And this is a sentence
 
 ## Subheading
-text `and`
+text `and` **bold** 
+***
+
 
 ###  Third level heading
+
+***
+hhhhh
+***
+hhhh
