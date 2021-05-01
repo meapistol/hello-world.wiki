@@ -7,6 +7,6 @@ How does it look?
 And this is a sentence
 
 ## Subheading
-text
+text `and`
 
 ###  Third level heading
